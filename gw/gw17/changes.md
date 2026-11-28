@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-11-28 08:49 GMT. 57 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-11-28 23:48 GMT. 61 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -40,6 +40,7 @@ Built 2026-11-28 08:49 GMT. 57 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Vissel Kobe (GW base)
+- GK Gonda Shuichi: DOUBT: DOUBT LIKELY/B (Hurt in collision v Chiba (28 Nov), replaced at 70 minutes; no body part, diagnosis or timetable; R18 (6 Dec at Hiroshima) doubtful; Soccer King via Ultra World Soccer [Hub LIVE-20261128-004] 2026-11-28)
 - RW Muto Yoshinori: DOUBT: DOUBT WATCH/A (Not in R17 squad v Chiba (28 Nov) after 20 Nov injury exit and 24 Nov ACLE omission; no diagnosis or timetable; J.League match 112808 lineup [Hub DSR-20261128-07] 2026-11-28)
 
 ### Kyoto (GW base)
@@ -61,7 +62,7 @@ Built 2026-11-28 08:49 GMT. 57 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Okayama (GW base)
-- No change
+- RCM Oberdan: DOUBT: DOUBT LIKELY/A (Left shoulder injury v Kashima (28 Nov), replaced at 39 minutes; manager suspects dislocation; no diagnosis; R18 in doubt; J.League match 112804 review, coach comments [Hub LIVE-20261129-001] 2026-11-28)
 
 ### Shimizu S-Pulse (GW base)
 - No change
