@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-11-29 08:49 GMT. 72 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-11-29 23:49 GMT. 75 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -13,7 +13,7 @@ Built 2026-11-29 08:49 GMT. 72 availability rows. El Golazo in for 0/20 clubs.
 ## By club
 
 ### Avispa Fukuoka (GW base)
-- No change
+- RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
 - No change
@@ -38,7 +38,7 @@ Built 2026-11-29 08:49 GMT. 72 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Kawasaki Frontale (GW base)
-- No change
+- RDM Yamamoto Yuki: DOUBT: DOUBT LIKELY/B (Started R17 v Gamba (29 Nov), replaced at 27 minutes; stretchered off injured per Gekisaka; no body part, diagnosis or timetable; R18 (4 to 6 Dec) in doubt; J.League match 112928 live commentary; Gekisaka [Hub LIVE-20261129-002] 2026-11-29)
 
 ### Vissel Kobe (GW base)
 - GK Gonda Shuichi: DOUBT: DOUBT LIKELY/A (Official match record shows concussion substitution at 70 minutes v Chiba (28 Nov); reported examinations found no major problem (secondary, grade C); no diagnosis or clearance; R18 (6 Dec at Hiroshima) unresolved; J.League match 112808 record; Football Tribe [Hub DSR-20261129-01] 2026-11-29)
@@ -60,7 +60,7 @@ Built 2026-11-29 08:49 GMT. 72 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Nagoya Grampus (GW base)
-- No change
+- CB Fujii Haruya: DOUBT: DOUBT UNKNOWN/B (Not in R17 matchday squad v Fukuoka (29 Nov), neither XI nor bench; no reason published; squad omission only, not a diagnosis; R18 at Urawa 5 Dec; J.League match 112904 teamsheet via live commentary and Sportsnavi [Hub LIVE-20261130-001] 2026-11-29)
 
 ### Okayama (GW base)
 - RCM Oberdan: DOUBT: DOUBT LIKELY/A (Left shoulder injury v Kashima (28 Nov), replaced at 39 minutes; manager suspects dislocation; no diagnosis; R18 in doubt; J.League match 112804 review, coach comments [Hub LIVE-20261129-001] 2026-11-28)
