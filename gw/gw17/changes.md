@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-11-29 23:49 GMT. 75 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-11-30 08:48 GMT. 79 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -22,7 +22,7 @@ Built 2026-11-29 23:49 GMT. 75 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### FC Tokyo (GW base)
-- RCM Ko Takahiro: DOUBT: DOUBT LIKELY/B (Replaced at 77 minutes v Yokohama FM (29 Nov) with reported suspected concussion; diagnosis and clearance pending; Soccer Digest (Shiratori Kazuhiro) [Hub DSR-20261129-04] 2026-11-29)
+- RCM Ko Takahiro: DOUBT: DOUBT LIKELY/A (Official match remarks confirm concussion substitution at 77 minutes v Yokohama FM (29 Nov); diagnosis, clearance and next-match availability unverified; J.League match 112903 official record [Hub DSR-20261130-04] 2026-11-29)
 - ST1 Nakagawa Teruhito: DOUBT: DOUBT LIKELY/B (Left on a stretcher at 43 minutes v Yokohama FM (29 Nov) after goalkeeper collision; lower-abdominal area reported, no diagnosis; 4 Dec availability unknown; Nikkan Sports; Soccer Digest [Hub DSR-20261129-03] 2026-11-29)
 
 ### Gamba Osaka (GW base)
@@ -48,7 +48,7 @@ Built 2026-11-29 23:49 GMT. 75 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Machida (GW base)
-- No change
+- RWB Akimoto Takahiro: DOUBT: DOUBT LIKELY/B (Absent v Verdy (29 Nov) after ACL Two; coach Kuroda attributed omissions of Nakamura and Akimoto to injury in general terms; no diagnosis or timetable; Nikkan Sports 29 Nov [Hub DSR-20261130-06] 2026-11-29)
 
 ### Yokohama F. Marinos (GW base)
 - No change
