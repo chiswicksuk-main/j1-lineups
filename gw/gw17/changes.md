@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-01 08:48 GMT. 86 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-01 23:48 GMT. 90 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -42,10 +42,9 @@ Built 2026-12-01 08:48 GMT. 86 availability rows. El Golazo in for 0/20 clubs.
 - RDM Yamamoto Yuki: DOUBT: DOUBT LIKELY/B (Started R17 v Gamba (29 Nov), replaced at 27 minutes; stretchered off injured per Gekisaka; no body part, diagnosis or timetable; R18 (4 to 6 Dec) in doubt; J.League match 112928 live commentary; Gekisaka [Hub LIVE-20261129-002] 2026-11-29)
 
 ### Vissel Kobe (GW base)
-- GK Gonda Shuichi: DOUBT: DOUBT LIKELY/A (Official match record shows concussion substitution at 70 minutes v Chiba (28 Nov); reported examinations found no major problem (secondary, grade C); no diagnosis or clearance; R18 (6 Dec at Hiroshima) unresolved; J.League match 112808 record; Football Tribe [Hub DSR-20261129-01] 2026-11-29)
-- RB Sakai Gotoku: DOUBT: DOUBT WATCH/B (Not in R17 squad v Chiba (28 Nov); official ACLE preview places omission under emerging injuries alongside Muto and Sasaki; no injury, diagnosis or timetable named; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 preview [Hub LIVE-20261201-001] 2026-11-28)
-- LCM Sasaki Daiju: DOUBT: DOUBT WATCH/B (Not in R17 squad v Chiba (28 Nov); official ACLE preview places omission under emerging injuries alongside Muto and Sakai; no injury, diagnosis or timetable named; separate from October meniscus records; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 preview [Hub LIVE-20261201-002] 2026-11-28)
-- RW Muto Yoshinori: DOUBT: DOUBT WATCH/A (Not in R17 squad v Chiba (28 Nov) after 20 Nov injury exit and 24 Nov ACLE omission; no diagnosis or timetable; J.League match 112808 lineup [Hub DSR-20261128-07] 2026-11-28)
+- RB Sakai Gotoku: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-005] 2026-12-01)
+- LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
+- RW Muto Yoshinori: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), third straight omission after 20 Nov injury exit; no diagnosis or timetable; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-004] 2026-12-01)
 
 ### Kyoto (GW base)
 - No change
