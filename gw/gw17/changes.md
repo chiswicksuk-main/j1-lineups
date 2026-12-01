@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-11-30 23:49 GMT. 81 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-01 08:48 GMT. 86 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -16,7 +16,8 @@ Built 2026-11-30 23:49 GMT. 81 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- No change
+- GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Trained separately on 1 Dec; coach Pablo Machin reported adductor discomfort; no tear, side, onset date or timetable; doubt for next match; Sponichi Annex [Hub DSR-20261201-02] 2026-12-01)
+- LCM Irvine Jackson: DOUBT: DOUBT UNKNOWN/B (Left the pitch during the 1 Dec public session; no reason or injury reported; Noborizato tried in defensive midfield in game-format drills; Sponichi Annex [Hub DSR-20261201-05] 2026-12-01)
 
 ### Chiba (GW base)
 - No change
