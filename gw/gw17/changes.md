@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-02 08:48 GMT. 91 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-02 23:48 GMT. 93 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -27,7 +27,7 @@ Built 2026-12-02 08:48 GMT. 91 availability rows. El Golazo in for 0/20 clubs.
 - ST1 Nakagawa Teruhito: DOUBT: DOUBT LIKELY/B (Left on a stretcher at 43 minutes v Yokohama FM (29 Nov) after goalkeeper collision; lower-abdominal area reported, no diagnosis; 4 Dec availability unknown; Nikkan Sports; Soccer Digest [Hub DSR-20261129-03] 2026-11-29)
 
 ### Gamba Osaka (GW base)
-- AM Jebali Issam: DOUBT: DOUBT WATCH/B (Omitted from R15 squad after reported leg concern; R17 (29 Nov at Kawasaki) availability unknown [carried from GW16, re-check]; Chunichi Sports via Yahoo [Hub LIVE-20261123-001] 2026-11-22)
+- AM Jebali Issam: DOUBT: DOUBT LIKELY/B (Absence continues per official ACLE MD6 preview; not in ACLE squad at Jeonbuk (2 Dec); follows reported leg concern and R15 omission; no diagnosis or timetable; R18 (6 Dec v Yokohama FM) in doubt; J.League ACLE match 120201 preview; Gekisaka and Sakanowa teamsheets [Hub LIVE-20261202-004] 2026-12-02)
 
 ### Sanfrecce Hiroshima (GW base)
 - CB Araki Hayato: DOUBT: DOUBT LIKELY/B (Right hamstring-area discomfort; withdrawn at half-time at Kashiwa (28 Nov) as a precaution; no diagnosis or return date; Nikkan Sports [Hub DSR-20261129-02] 2026-11-28)
