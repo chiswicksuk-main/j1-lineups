@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-04 08:49 GMT. 108 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-04 23:48 GMT. 111 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -23,8 +23,7 @@ Built 2026-12-04 08:49 GMT. 108 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### FC Tokyo (GW base)
-- RCM Ko Takahiro: DOUBT: DOUBT LIKELY/A (Official match remarks confirm concussion substitution at 77 minutes v Yokohama FM (29 Nov); diagnosis, clearance and next-match availability unverified; J.League match 112903 official record [Hub DSR-20261130-04] 2026-11-29)
-- ST1 Nakagawa Teruhito: DOUBT: DOUBT LIKELY/B (Left on a stretcher at 43 minutes v Yokohama FM (29 Nov) after goalkeeper collision; lower-abdominal area reported, no diagnosis; 4 Dec availability unknown; Nikkan Sports; Soccer Digest [Hub DSR-20261129-03] 2026-11-29)
+- ST1 Nakagawa Teruhito: DOUBT: DOUBT LIKELY/A (Not in R18 matchday squad v Kawasaki 4 Dec after 29 Nov stretcher exit; no diagnosis or timetable; R19 in doubt; J.League match 120401 lineup [Hub LIVE-20261204-004] 2026-12-04)
 
 ### Gamba Osaka (GW base)
 - AM Jebali Issam: DOUBT: DOUBT LIKELY/B (Absence continues per official ACLE MD6 preview; not in ACLE squad at Jeonbuk (2 Dec); follows reported leg concern and R15 omission; no diagnosis or timetable; R18 (6 Dec v Yokohama FM) in doubt; J.League ACLE match 120201 preview; Gekisaka and Sakanowa teamsheets [Hub LIVE-20261202-004] 2026-12-02)
@@ -39,7 +38,7 @@ Built 2026-12-04 08:49 GMT. 108 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Kawasaki Frontale (GW base)
-- RDM Yamamoto Yuki: DOUBT: DOUBT LIKELY/B (Started R17 v Gamba (29 Nov), replaced at 27 minutes; stretchered off injured per Gekisaka; no body part, diagnosis or timetable; R18 (4 to 6 Dec) in doubt; J.League match 112928 live commentary; Gekisaka [Hub LIVE-20261129-002] 2026-11-29)
+- RDM Yamamoto Yuki: DOUBT: DOUBT LIKELY/A (Not in R18 matchday squad v FC Tokyo 4 Dec after 29 Nov stretcher exit; no diagnosis or timetable; R19 in doubt; J.League match 120401 lineup [Hub LIVE-20261204-005] 2026-12-04)
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
