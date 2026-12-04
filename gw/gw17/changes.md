@@ -1,10 +1,10 @@
 # GW17 lineups
 
-Built 2026-12-03 23:48 GMT. 99 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-04 08:48 GMT. 108 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
-- Nothing
+- Nagoya Grampus CB: NEEDS PICK, Fujii Haruya OUT
 
 ## Problems
 
@@ -17,7 +17,7 @@ Built 2026-12-03 23:48 GMT. 99 availability rows. El Golazo in for 0/20 clubs.
 
 ### Cerezo Osaka (GW base)
 - GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Trained separately on 1 Dec; coach Pablo Machin reported adductor discomfort; no tear, side, onset date or timetable; doubt for next match; Sponichi Annex [Hub DSR-20261201-02] 2026-12-01)
-- LCM Irvine Jackson: DOUBT: DOUBT UNKNOWN/B (Left the pitch during the 1 Dec public session; no reason or injury reported; Noborizato tried in defensive midfield in game-format drills; Sponichi Annex [Hub DSR-20261201-05] 2026-12-01)
+- LCM Irvine Jackson: DOUBT: DOUBT LIKELY/B (Coach Pablo Machin says medical staff must assess him before squad selection for Mito (5 Dec); left 1 Dec open session early; no diagnosis or recovery date; Sponichi via Yahoo [Hub DSR-20261204-05] 2026-12-04)
 
 ### Chiba (GW base)
 - No change
@@ -42,9 +42,8 @@ Built 2026-12-03 23:48 GMT. 99 availability rows. El Golazo in for 0/20 clubs.
 - RDM Yamamoto Yuki: DOUBT: DOUBT LIKELY/B (Started R17 v Gamba (29 Nov), replaced at 27 minutes; stretchered off injured per Gekisaka; no body part, diagnosis or timetable; R18 (4 to 6 Dec) in doubt; J.League match 112928 live commentary; Gekisaka [Hub LIVE-20261129-002] 2026-11-29)
 
 ### Vissel Kobe (GW base)
-- RB Sakai Gotoku: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-005] 2026-12-01)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
-- RW Muto Yoshinori: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), third straight omission after 20 Nov injury exit; no diagnosis or timetable; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-004] 2026-12-01)
+- RW Muto Yoshinori: DOUBT: DOUBT LIKELY/B (Partially joined group work on 3 Dec; left leg hurt v Mito on 20 Nov; no diagnosis or timetable; R18 (6 Dec at Hiroshima) selection pending; Sponichi via Livedoor [Hub LIVE-20261203-004] 2026-12-03)
 
 ### Kyoto (GW base)
 - No change
@@ -62,7 +61,7 @@ Built 2026-12-03 23:48 GMT. 99 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Nagoya Grampus (GW base)
-- CB Fujii Haruya: DOUBT: DOUBT UNKNOWN/B (Not in R17 matchday squad v Fukuoka (29 Nov), neither XI nor bench; no reason published; squad omission only, not a diagnosis; R18 at Urawa 5 Dec; J.League match 112904 teamsheet via live commentary and Sportsnavi [Hub LIVE-20261130-001] 2026-11-29)
+- CB Fujii Haruya: NEEDS PICK: Fujii Haruya OUT CONFIRMED/A (Club confirms left medial malleolus stress fracture (CT and MRI) and surgery on 1 Dec; recovery timeframe not published; Nagoya Grampus press release 3 Dec [Hub DSR-20261204-01] 2026-12-03), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Okayama (GW base)
 - RCM Oberdan: DOUBT: DOUBT LIKELY/A (Left shoulder injury v Kashima (28 Nov), replaced at 39 minutes; manager suspects dislocation; no diagnosis; R18 in doubt; J.League match 112804 review, coach comments [Hub LIVE-20261129-001] 2026-11-28)
