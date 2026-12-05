@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-05 08:49 GMT. 124 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-05 23:48 GMT. 125 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -62,6 +62,7 @@ Built 2026-12-05 08:49 GMT. 124 availability rows. El Golazo in for 0/20 clubs.
 
 ### Nagoya Grampus (GW base)
 - CB Fujii Haruya: NEEDS PICK: Fujii Haruya OUT CONFIRMED/A (Club confirms left medial malleolus stress fracture (CT and MRI) and surgery on 1 Dec; recovery timeframe not published; Nagoya Grampus press release 3 Dec [Hub DSR-20261204-01] 2026-12-03), no usable alternate; ticked starter at 0% with no alternate, check
+- LWB Izumi Ryuji: DOUBT: DOUBT LIKELY/B (Missed R18 at Urawa (5 Dec) after an accident in training this week; not in the official 20; no diagnosis, body part or timetable; R19 (13 Dec v Mito) in doubt; Chunichi Sports 5 Dec; J.League match 120503 lineup [Hub LIVE-20261206-001] 2026-12-05)
 
 ### Okayama (GW base)
 - RCM Oberdan: DOUBT: DOUBT LIKELY/A (Left shoulder injury v Kashima (28 Nov), replaced at 39 minutes; manager suspects dislocation; no diagnosis; R18 in doubt; J.League match 112804 review, coach comments [Hub LIVE-20261129-001] 2026-11-28)
