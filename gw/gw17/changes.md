@@ -1,9 +1,10 @@
 # GW17 lineups
 
-Built 2026-12-04 23:48 GMT. 111 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-05 08:49 GMT. 124 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
+- Kawasaki Frontale RDM: NEEDS PICK, Yamamoto Yuki OUT
 - Nagoya Grampus CB: NEEDS PICK, Fujii Haruya OUT
 
 ## Problems
@@ -17,7 +18,7 @@ Built 2026-12-04 23:48 GMT. 111 availability rows. El Golazo in for 0/20 clubs.
 
 ### Cerezo Osaka (GW base)
 - GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Trained separately on 1 Dec; coach Pablo Machin reported adductor discomfort; no tear, side, onset date or timetable; doubt for next match; Sponichi Annex [Hub DSR-20261201-02] 2026-12-01)
-- LCM Irvine Jackson: DOUBT: DOUBT LIKELY/B (Coach Pablo Machin says medical staff must assess him before squad selection for Mito (5 Dec); left 1 Dec open session early; no diagnosis or recovery date; Sponichi via Yahoo [Hub DSR-20261204-05] 2026-12-04)
+- LCM Irvine Jackson: DOUBT: DOUBT LIKELY/A (Outside the official squad v Mito (5 Dec) after coach said a fitness check was needed; no diagnosis or timetable; J.League match 120505 lineup [Hub DSR-20261205-09] 2026-12-05)
 
 ### Chiba (GW base)
 - No change
@@ -38,7 +39,7 @@ Built 2026-12-04 23:48 GMT. 111 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Kawasaki Frontale (GW base)
-- RDM Yamamoto Yuki: DOUBT: DOUBT LIKELY/A (Not in R18 matchday squad v FC Tokyo 4 Dec after 29 Nov stretcher exit; no diagnosis or timetable; R19 in doubt; J.League match 120401 lineup [Hub LIVE-20261204-005] 2026-12-04)
+- RDM Yamamoto Yuki: NEEDS PICK: Yamamoto Yuki OUT CONFIRMED/A (Club confirms left ankle deltoid and anterior inferior tibiofibular ligament injuries sustained v Gamba 29 Nov; missed FC Tokyo squad 4 Dec; no return timetable; Kawasaki Frontale club announcement 5 Dec [Hub DSR-20261205-01] 2026-12-05), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
