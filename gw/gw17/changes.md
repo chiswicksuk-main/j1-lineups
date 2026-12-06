@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-06 08:48 GMT. 140 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-06 23:48 GMT. 141 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -45,6 +45,7 @@ Built 2026-12-06 08:48 GMT. 140 availability rows. El Golazo in for 0/20 clubs.
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
+- ST Osako Yuya: DOUBT: DOUBT LIKELY/B (Left the pitch at 72 minutes v Hiroshima (6 Dec) with a suspected concussion after a head collision; no club statement, diagnosis or clearance; Emperor's Cup 9 Dec then R19 at Shimizu 12 Dec; Soccer King match report 6 Dec [Hub LIVE-20261206-002] 2026-12-06)
 - RW Muto Yoshinori: DOUBT: DOUBT LIKELY/A (Outside the matchday squad at Hiroshima (6 Dec) after 3 Dec partial group training; no diagnosis or return date; J.League match 120603 lineup [Hub DSR-20261206-10] 2026-12-06)
 
 ### Kyoto (GW base)
