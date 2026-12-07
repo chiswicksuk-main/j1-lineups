@@ -1,10 +1,13 @@
 # GW17 lineups
 
-Built 2026-12-07 08:48 GMT. 143 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-07 23:48 GMT. 149 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
+- Kashima Antlers RCM: NEEDS PICK, Misao Kento SUSPENDED
 - Kawasaki Frontale RDM: NEEDS PICK, Yamamoto Yuki OUT
+- Kyoto ST: NEEDS PICK, Rafael Elias SUSPENDED
+- Mito RB: NEEDS PICK, Mase Takumi SUSPENDED
 - Nagoya Grampus CB: NEEDS PICK, Fujii Haruya OUT
 
 ## Problems
@@ -35,7 +38,7 @@ Built 2026-12-07 08:48 GMT. 143 availability rows. El Golazo in for 0/20 clubs.
 - CB Araki Hayato: DOUBT: DOUBT LIKELY/A (Outside the matchday squad v Kobe (6 Dec) after 28 Nov hamstring-area discomfort; no diagnosis or return date; J.League match 120603 lineup [Hub DSR-20261206-13] 2026-12-06)
 
 ### Kashima Antlers (GW base)
-- No change
+- RCM Misao Kento: NEEDS PICK: Misao Kento SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 at Hiroshima (13 Dec); Emperor's Cup R16 (9 Dec) not listed; J.League suspension notice 35563 [Hub LIVE-20261207-001] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Kashiwa Reysol (GW base)
 - No change
@@ -49,7 +52,7 @@ Built 2026-12-07 08:48 GMT. 143 availability rows. El Golazo in for 0/20 clubs.
 - RW Muto Yoshinori: DOUBT: DOUBT LIKELY/A (Outside the matchday squad at Hiroshima (6 Dec) after 3 Dec partial group training; no diagnosis or return date; J.League match 120603 lineup [Hub DSR-20261206-10] 2026-12-06)
 
 ### Kyoto (GW base)
-- No change
+- ST Rafael Elias: NEEDS PICK: Rafael Elias SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 v Chiba (13 Dec); disciplinary only; J.League suspension notice 35563 [Hub LIVE-20261207-002] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Machida (GW base)
 - RWB Akimoto Takahiro: DOUBT: DOUBT LIKELY/B (Absent v Verdy (29 Nov) after ACL Two; coach Kuroda attributed omissions of Nakamura and Akimoto to injury in general terms; no diagnosis or timetable; Nikkan Sports 29 Nov [Hub DSR-20261130-06] 2026-11-29)
@@ -58,7 +61,7 @@ Built 2026-12-07 08:48 GMT. 143 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Mito (GW base)
-- No change
+- RB Mase Takumi: NEEDS PICK: Mase Takumi SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 at Nagoya (13 Dec); J.League suspension notice 35563 [Hub LIVE-20261207-004] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### V-Varen Nagasaki (GW base)
 - No change
