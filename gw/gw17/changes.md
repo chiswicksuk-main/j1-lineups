@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-09 08:48 GMT. 154 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-09 23:48 GMT. 159 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -22,7 +22,6 @@ Built 2026-12-09 08:48 GMT. 154 availability rows. El Golazo in for 0/20 clubs.
 ### Cerezo Osaka (GW base)
 - GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Trained separately on 1 Dec; coach Pablo Machin reported adductor discomfort; no tear, side, onset date or timetable; doubt for next match; Sponichi Annex [Hub DSR-20261201-02] 2026-12-01)
 - LCM Irvine Jackson: DOUBT: DOUBT LIKELY/A (Outside the official squad v Mito (5 Dec) after coach said a fitness check was needed; no diagnosis or timetable; J.League match 120505 lineup [Hub DSR-20261205-09] 2026-12-05)
-- RCM Tanaka Shunta: DOUBT: DOUBT WATCH/A (Replaced at 73 minutes v Mito (5 Dec) with some discomfort per coach Pablo Machin; no diagnosis or recovery date; Cerezo Osaka club match report and coach comments 5 Dec [Hub DSR-20261206-03] 2026-12-05)
 - ST2 Thiago Andrade: DOUBT: DOUBT LIKELY/A (Taken off injured at 90+5 v Mito (5 Dec) per coach Pablo Machin; new incident; no diagnosis or recovery date; Cerezo Osaka club match report and coach comments 5 Dec [Hub DSR-20261206-04] 2026-12-05)
 
 ### Chiba (GW base)
@@ -35,7 +34,7 @@ Built 2026-12-09 08:48 GMT. 154 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Sanfrecce Hiroshima (GW base)
-- CB Araki Hayato: DOUBT: DOUBT LIKELY/A (Outside the matchday squad v Kobe (6 Dec) after 28 Nov hamstring-area discomfort; no diagnosis or return date; J.League match 120603 lineup [Hub DSR-20261206-13] 2026-12-06)
+- No change
 
 ### Kashima Antlers (GW base)
 - RCM Misao Kento: NEEDS PICK: Misao Kento SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 at Hiroshima (13 Dec); Emperor's Cup R16 (9 Dec) not listed; J.League suspension notice 35563 [Hub LIVE-20261207-001] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
@@ -48,7 +47,6 @@ Built 2026-12-09 08:48 GMT. 154 availability rows. El Golazo in for 0/20 clubs.
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
-- ST Osako Yuya: DOUBT: DOUBT LIKELY/A (Official match record confirms concussion-protocol substitution at 72 min v Hiroshima 6 Dec. No diagnosis or return timetable published. Cup and league availability unresolved.; J.League official match record 34693 [Hub DSR-20261207-01] 2026-12-06)
 - RW Muto Yoshinori: DOUBT: DOUBT LIKELY/A (Outside the matchday squad at Hiroshima (6 Dec) after 3 Dec partial group training; no diagnosis or return date; J.League match 120603 lineup [Hub DSR-20261206-10] 2026-12-06)
 
 ### Kyoto (GW base)
