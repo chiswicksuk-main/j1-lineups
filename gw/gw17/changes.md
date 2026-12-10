@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-09 23:48 GMT. 159 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-10 08:51 GMT. 166 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
