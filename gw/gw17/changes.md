@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-11 08:51 GMT. 173 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-11 23:51 GMT. 180 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -20,8 +20,8 @@ Built 2026-12-11 08:51 GMT. 173 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Trained separately on 1 Dec; coach Pablo Machin reported adductor discomfort; no tear, side, onset date or timetable; doubt for next match; Sponichi Annex [Hub DSR-20261201-02] 2026-12-01)
-- LCM Irvine Jackson: DOUBT: DOUBT LIKELY/A (Outside the official squad v Mito (5 Dec) after coach said a fitness check was needed; no diagnosis or timetable; J.League match 120505 lineup [Hub DSR-20261205-09] 2026-12-05)
+- GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Still named among Cerezo's injured first-team players in R19 preview, after 1 Dec adductor discomfort and separate training. No diagnosis or timetable.; Sponichi via Yahoo 11 Dec [Hub LIVE-20261211-003] 2026-12-11)
+- LCM Irvine Jackson: DOUBT: DOUBT LIKELY/B (Named among Cerezo's injured first-team players in R19 preview; first press description of absence as injury; missed 5 Dec J1 and 9 Dec cup squads. No body part, diagnosis or timetable.; Sponichi via Yahoo 11 Dec [Hub LIVE-20261211-002] 2026-12-11)
 - ST2 Thiago Andrade: DOUBT: DOUBT LIKELY/A (Taken off injured at 90+5 v Mito (5 Dec) per coach Pablo Machin; new incident; no diagnosis or recovery date; Cerezo Osaka club match report and coach comments 5 Dec [Hub DSR-20261206-04] 2026-12-05)
 
 ### Chiba (GW base)
