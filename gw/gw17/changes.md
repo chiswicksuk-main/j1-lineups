@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-10 23:51 GMT. 167 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-11 08:51 GMT. 173 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -31,7 +31,7 @@ Built 2026-12-10 23:51 GMT. 167 availability rows. El Golazo in for 0/20 clubs.
 - ST1 Nakagawa Teruhito: DOUBT: DOUBT LIKELY/A (Not in R18 matchday squad v Kawasaki 4 Dec after 29 Nov stretcher exit; no diagnosis or timetable; R19 in doubt; J.League match 120401 lineup [Hub LIVE-20261204-004] 2026-12-04)
 
 ### Gamba Osaka (GW base)
-- No change
+- LCB Sasaki Shogo: DOUBT: DOUBT LIKELY/B (R19 preview says he was injured v Yokohama FM on 6 Dec, replaced at 62 min; no diagnosis or recovery target; J.League R19 match 121203 preview [Hub DSR-20261211-05] 2026-12-11)
 
 ### Sanfrecce Hiroshima (GW base)
 - No change
@@ -47,7 +47,7 @@ Built 2026-12-10 23:51 GMT. 167 availability rows. El Golazo in for 0/20 clubs.
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
-- RW Muto Yoshinori: DOUBT: DOUBT LIKELY/A (Outside the matchday squad at Hiroshima (6 Dec) after 3 Dec partial group training; no diagnosis or return date; J.League match 120603 lineup [Hub DSR-20261206-10] 2026-12-06)
+- RW Muto Yoshinori: DOUBT: DOUBT LIKELY/B (Skibbe says training progressing well and hopes he can play v Yokohama FM on 19 Dec; no full-training clearance; 12 Dec Shimizu participation not established; Sponichi via Livedoor, Skibbe interview 11 Dec [Hub DSR-20261211-01] 2026-12-11)
 
 ### Kyoto (GW base)
 - ST Rafael Elias: NEEDS PICK: Rafael Elias SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 v Chiba (13 Dec); disciplinary only; J.League suspension notice 35563 [Hub LIVE-20261207-002] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
