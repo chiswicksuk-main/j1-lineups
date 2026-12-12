@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-12 08:51 GMT. 192 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-12 23:51 GMT. 194 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -50,6 +50,7 @@ Built 2026-12-12 08:51 GMT. 192 availability rows. El Golazo in for 0/20 clubs.
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
+- ST Osako Yuya: DOUBT: DOUBT UNKNOWN/A (Outside R19 matchday squad at Shimizu 12 Dec (not in XI or nine subs); cause unpublished. Follows 6 Dec concussion-protocol sub. Next J1 R20 v Yokohama FM 19 Dec.; J.League R19 match 121201 lineup [Hub LIVE-20261213-001] 2026-12-12)
 
 ### Kyoto (GW base)
 - ST Rafael Elias: NEEDS PICK: Rafael Elias SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 v Chiba (13 Dec); disciplinary only; J.League suspension notice 35563 [Hub LIVE-20261207-002] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
