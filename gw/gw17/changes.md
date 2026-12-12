@@ -1,9 +1,11 @@
 # GW17 lineups
 
-Built 2026-12-11 23:51 GMT. 180 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-12 08:51 GMT. 192 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
+- Cerezo Osaka GK: Abe Koto promoted, set Start %
+- Cerezo Osaka LCM: NEEDS PICK, Irvine Jackson OUT
 - Kashima Antlers RCM: NEEDS PICK, Misao Kento SUSPENDED
 - Kawasaki Frontale RDM: NEEDS PICK, Yamamoto Yuki OUT
 - Kyoto ST: NEEDS PICK, Rafael Elias SUSPENDED
@@ -20,8 +22,9 @@ Built 2026-12-11 23:51 GMT. 180 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- GK Nakamura Kosuke: DOUBT: DOUBT LIKELY/B (Still named among Cerezo's injured first-team players in R19 preview, after 1 Dec adductor discomfort and separate training. No diagnosis or timetable.; Sponichi via Yahoo 11 Dec [Hub LIVE-20261211-003] 2026-12-11)
-- LCM Irvine Jackson: DOUBT: DOUBT LIKELY/B (Named among Cerezo's injured first-team players in R19 preview; first press description of absence as injury; missed 5 Dec J1 and 9 Dec cup squads. No body part, diagnosis or timetable.; Sponichi via Yahoo 11 Dec [Hub LIVE-20261211-002] 2026-12-11)
+- Out: Nakamura Kosuke. In: Abe Koto
+- GK Abe Koto: Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %
+- LCM Irvine Jackson: NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check
 - ST2 Thiago Andrade: DOUBT: DOUBT LIKELY/A (Taken off injured at 90+5 v Mito (5 Dec) per coach Pablo Machin; new incident; no diagnosis or recovery date; Cerezo Osaka club match report and coach comments 5 Dec [Hub DSR-20261206-04] 2026-12-05)
 
 ### Chiba (GW base)
@@ -47,7 +50,6 @@ Built 2026-12-11 23:51 GMT. 180 availability rows. El Golazo in for 0/20 clubs.
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
-- RW Muto Yoshinori: DOUBT: DOUBT LIKELY/B (Skibbe says training progressing well and hopes he can play v Yokohama FM on 19 Dec; no full-training clearance; 12 Dec Shimizu participation not established; Sponichi via Livedoor, Skibbe interview 11 Dec [Hub DSR-20261211-01] 2026-12-11)
 
 ### Kyoto (GW base)
 - ST Rafael Elias: NEEDS PICK: Rafael Elias SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 v Chiba (13 Dec); disciplinary only; J.League suspension notice 35563 [Hub LIVE-20261207-002] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
@@ -66,7 +68,7 @@ Built 2026-12-11 23:51 GMT. 180 availability rows. El Golazo in for 0/20 clubs.
 
 ### Nagoya Grampus (GW base)
 - CB Fujii Haruya: NEEDS PICK: Fujii Haruya OUT CONFIRMED/A (Club confirms left medial malleolus stress fracture (CT and MRI) and surgery on 1 Dec; recovery timeframe not published; Nagoya Grampus press release 3 Dec [Hub DSR-20261204-01] 2026-12-03), no usable alternate; ticked starter at 0% with no alternate, check
-- LWB Izumi Ryuji: DOUBT: DOUBT LIKELY/B (Still listed among sidelined players in 9 Dec training report before Mito, after missing R18 following a training incident. No diagnosis or return date.; Targma Akasyachi Shinpo public intro 9 Dec [Hub DSR-20261209-02] 2026-12-09)
+- LWB Izumi Ryuji: DOUBT: DOUBT LIKELY/B (Refers to rehabilitation at 12 Dec session; full-team participation and return date unverified.; Akasyachi Shinpou (Targma) public intro 12 Dec [Hub DSR-20261212-11] 2026-12-12)
 
 ### Okayama (GW base)
 - No change
