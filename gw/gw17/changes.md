@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-13 08:51 GMT. 207 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-13 23:51 GMT. 212 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -21,7 +21,7 @@ Built 2026-12-13 08:51 GMT. 207 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- Out: Nakamura Kosuke, Thiago Andrade. In: Sabbag Daccarett Pablo David, Abe Koto
+- Out: Nakamura Kosuke, Thiago Andrade. In: Abe Koto, Sabbag Daccarett Pablo David
 - GK Abe Koto: Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %
 - LCM Irvine Jackson: NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check
 - ST2 Sabbag Daccarett Pablo David: Thiago Andrade removed: OUT CONFIRMED/A (Club announced right ankle deltoid ligament damage and lateral malleolus bone bruise from 5 Dec match v Mito. No recovery timetable published.; Cerezo Osaka club notice 13 Dec [Hub DSR-20261213-01] 2026-12-13). Alternate promoted, set Start %
@@ -52,7 +52,7 @@ Built 2026-12-13 08:51 GMT. 207 availability rows. El Golazo in for 0/20 clubs.
 - ST Osako Yuya: DOUBT: DOUBT UNKNOWN/A (Outside R19 matchday squad at Shimizu 12 Dec (not in XI or nine subs); cause unpublished. Follows 6 Dec concussion-protocol sub. Next J1 R20 v Yokohama FM 19 Dec.; J.League R19 match 121201 lineup [Hub LIVE-20261213-001] 2026-12-12)
 
 ### Kyoto (GW base)
-- No change
+- CB Suzuki Yoshinori: DOUBT: DOUBT LIKELY/B (Forced off at 22 min in R19 v JEF Chiba (13 Dec) after an accident, replaced by Ishida. No diagnosis or timetable. Next J1 R20 at Okayama 19 Dec.; Kyoto Shimbun 13 Dec; J.League R19 match 121303 lineup [Hub LIVE-20261214-005] 2026-12-13)
 
 ### Machida (GW base)
 - RWB Akimoto Takahiro: DOUBT: DOUBT LIKELY/B (Absent v Verdy (29 Nov) after ACL Two; coach Kuroda attributed omissions of Nakamura and Akimoto to injury in general terms; no diagnosis or timetable; Nikkan Sports 29 Nov [Hub DSR-20261130-06] 2026-11-29)
@@ -68,6 +68,7 @@ Built 2026-12-13 08:51 GMT. 207 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Nagoya Grampus (GW base)
+- LCB Sato Yota: DOUBT: DOUBT LIKELY/B (Hurt right knee landing after a corner in R19 v Mito (13 Dec) and stretchered off; Petrovic said tests pending and it may not be a simple injury. No diagnosis or timetable. Next J1 R20 weekend of 19 Dec.; Chunichi Sports 13 Dec [Hub LIVE-20261214-001] 2026-12-13)
 - CB Fujii Haruya: NEEDS PICK: Fujii Haruya OUT CONFIRMED/A (Club confirms left medial malleolus stress fracture (CT and MRI) and surgery on 1 Dec; recovery timeframe not published; Nagoya Grampus press release 3 Dec [Hub DSR-20261204-01] 2026-12-03), no usable alternate; ticked starter at 0% with no alternate, check
 - LWB Izumi Ryuji: DOUBT: DOUBT LIKELY/B (Refers to rehabilitation at 12 Dec session; full-team participation and return date unverified.; Akasyachi Shinpou (Targma) public intro 12 Dec [Hub DSR-20261212-11] 2026-12-12)
 
