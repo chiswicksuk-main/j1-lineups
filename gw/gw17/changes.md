@@ -1,15 +1,14 @@
 # GW17 lineups
 
-Built 2026-12-12 23:51 GMT. 194 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-13 08:51 GMT. 207 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
 - Cerezo Osaka GK: Abe Koto promoted, set Start %
 - Cerezo Osaka LCM: NEEDS PICK, Irvine Jackson OUT
-- Kashima Antlers RCM: NEEDS PICK, Misao Kento SUSPENDED
+- Cerezo Osaka ST2: Sabbag Daccarett Pablo David promoted, set Start %
+- Kashiwa Reysol RAM: NEEDS PICK, Koizumi Yoshio SUSPENDED
 - Kawasaki Frontale RDM: NEEDS PICK, Yamamoto Yuki OUT
-- Kyoto ST: NEEDS PICK, Rafael Elias SUSPENDED
-- Mito RB: NEEDS PICK, Mase Takumi SUSPENDED
 - Nagoya Grampus CB: NEEDS PICK, Fujii Haruya OUT
 
 ## Problems
@@ -22,16 +21,16 @@ Built 2026-12-12 23:51 GMT. 194 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- Out: Nakamura Kosuke. In: Abe Koto
+- Out: Nakamura Kosuke, Thiago Andrade. In: Sabbag Daccarett Pablo David, Abe Koto
 - GK Abe Koto: Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %
 - LCM Irvine Jackson: NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check
-- ST2 Thiago Andrade: DOUBT: DOUBT LIKELY/A (Taken off injured at 90+5 v Mito (5 Dec) per coach Pablo Machin; new incident; no diagnosis or recovery date; Cerezo Osaka club match report and coach comments 5 Dec [Hub DSR-20261206-04] 2026-12-05)
+- ST2 Sabbag Daccarett Pablo David: Thiago Andrade removed: OUT CONFIRMED/A (Club announced right ankle deltoid ligament damage and lateral malleolus bone bruise from 5 Dec match v Mito. No recovery timetable published.; Cerezo Osaka club notice 13 Dec [Hub DSR-20261213-01] 2026-12-13). Alternate promoted, set Start %
 
 ### Chiba (GW base)
 - No change
 
 ### FC Tokyo (GW base)
-- ST1 Nakagawa Teruhito: DOUBT: DOUBT LIKELY/A (Not in R18 matchday squad v Kawasaki 4 Dec after 29 Nov stretcher exit; no diagnosis or timetable; R19 in doubt; J.League match 120401 lineup [Hub LIVE-20261204-004] 2026-12-04)
+- No change
 
 ### Gamba Osaka (GW base)
 - LCB Sasaki Shogo: DOUBT: DOUBT LIKELY/B (R19 preview says he was injured v Yokohama FM on 6 Dec, replaced at 62 min; no diagnosis or recovery target; J.League R19 match 121203 preview [Hub DSR-20261211-05] 2026-12-11)
@@ -40,10 +39,10 @@ Built 2026-12-12 23:51 GMT. 194 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Kashima Antlers (GW base)
-- RCM Misao Kento: NEEDS PICK: Misao Kento SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 at Hiroshima (13 Dec); Emperor's Cup R16 (9 Dec) not listed; J.League suspension notice 35563 [Hub LIVE-20261207-001] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
+- No change
 
 ### Kashiwa Reysol (GW base)
-- No change
+- RAM Koizumi Yoshio: NEEDS PICK: Koizumi Yoshio SUSPENDED LIKELY/A (Booked v Okayama 13 Dec; official log shows fourth J1 caution. Accumulation ban expected for rearranged R16 at Gamba 16 Dec. Formal list pending.; J.League player page 1500292 [Hub DSR-20261213-05] 2026-12-13), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Kawasaki Frontale (GW base)
 - RDM Yamamoto Yuki: NEEDS PICK: Yamamoto Yuki OUT CONFIRMED/A (Club confirms left ankle deltoid and anterior inferior tibiofibular ligament injuries sustained v Gamba 29 Nov; missed FC Tokyo squad 4 Dec; no return timetable; Kawasaki Frontale club announcement 5 Dec [Hub DSR-20261205-01] 2026-12-05), no usable alternate; ticked starter at 0% with no alternate, check
@@ -53,16 +52,17 @@ Built 2026-12-12 23:51 GMT. 194 availability rows. El Golazo in for 0/20 clubs.
 - ST Osako Yuya: DOUBT: DOUBT UNKNOWN/A (Outside R19 matchday squad at Shimizu 12 Dec (not in XI or nine subs); cause unpublished. Follows 6 Dec concussion-protocol sub. Next J1 R20 v Yokohama FM 19 Dec.; J.League R19 match 121201 lineup [Hub LIVE-20261213-001] 2026-12-12)
 
 ### Kyoto (GW base)
-- ST Rafael Elias: NEEDS PICK: Rafael Elias SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 v Chiba (13 Dec); disciplinary only; J.League suspension notice 35563 [Hub LIVE-20261207-002] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
+- No change
 
 ### Machida (GW base)
 - RWB Akimoto Takahiro: DOUBT: DOUBT LIKELY/B (Absent v Verdy (29 Nov) after ACL Two; coach Kuroda attributed omissions of Nakamura and Akimoto to injury in general terms; no diagnosis or timetable; Nikkan Sports 29 Nov [Hub DSR-20261130-06] 2026-11-29)
 
 ### Yokohama F. Marinos (GW base)
-- No change
+- LCB Fujii Shota: alternate Suwama Kosei removed: SUSPENDED LIKELY/A (Booked v Nagasaki 13 Dec; official log shows fourth separate J1 caution. Ban expected for R20 at Kobe 19 Dec. Formal list pending.; J.League player page 1631768 [Hub DSR-20261213-06] 2026-12-13)
+- RCB Inoue Taisei: alternate Suwama Kosei removed: SUSPENDED LIKELY/A (Booked v Nagasaki 13 Dec; official log shows fourth separate J1 caution. Ban expected for R20 at Kobe 19 Dec. Formal list pending.; J.League player page 1631768 [Hub DSR-20261213-06] 2026-12-13)
 
 ### Mito (GW base)
-- RB Mase Takumi: NEEDS PICK: Mase Takumi SUSPENDED CONFIRMED/A (One-match J1 ban for accumulated cautions; covers R19 at Nagoya (13 Dec); J.League suspension notice 35563 [Hub LIVE-20261207-004] 2026-12-07), no usable alternate; ticked starter at 0% with no alternate, check
+- No change
 
 ### V-Varen Nagasaki (GW base)
 - No change
