@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-14 08:51 GMT. 214 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-14 23:51 GMT. 218 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -21,7 +21,7 @@ Built 2026-12-14 08:51 GMT. 214 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- Out: Nakamura Kosuke, Thiago Andrade. In: Sabbag Daccarett Pablo David, Abe Koto
+- Out: Nakamura Kosuke, Thiago Andrade. In: Abe Koto, Sabbag Daccarett Pablo David
 - GK Abe Koto: Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %
 - LCM Irvine Jackson: NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check
 - ST2 Sabbag Daccarett Pablo David: Thiago Andrade removed: OUT CONFIRMED/A (Club announced right ankle deltoid ligament damage and lateral malleolus bone bruise from 5 Dec match v Mito. No recovery timetable published.; Cerezo Osaka club notice 13 Dec [Hub DSR-20261213-01] 2026-12-13). Alternate promoted, set Start %
@@ -42,7 +42,7 @@ Built 2026-12-14 08:51 GMT. 214 availability rows. El Golazo in for 0/20 clubs.
 - ST Suzuki Yuma: DOUBT: DOUBT LIKELY/B (Asked to come off v Hiroshima (13 Dec); Oniki described a leg complaint around a previously affected area and said he was being examined. No diagnosis or clearance; 16 Dec v Machida at risk.; Sponichi Annex 14 Dec [Hub DSR-20261214-02] 2026-12-14)
 
 ### Kashiwa Reysol (GW base)
-- RAM Koizumi Yoshio: NEEDS PICK: Koizumi Yoshio SUSPENDED LIKELY/A (Booked v Okayama 13 Dec; official log shows fourth J1 caution. Accumulation ban expected for rearranged R16 at Gamba 16 Dec. Formal list pending.; J.League player page 1500292 [Hub DSR-20261213-05] 2026-12-13), no usable alternate; ticked starter at 0% with no alternate, check
+- RAM Koizumi Yoshio: NEEDS PICK: Koizumi Yoshio SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (fourth J1 caution v Okayama 13 Dec). Covers rearranged R16 at Gamba 16 Dec only. Eligible again for R20 on 19 Dec, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-009] 2026-12-14), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Kawasaki Frontale (GW base)
 - RDM Yamamoto Yuki: NEEDS PICK: Yamamoto Yuki OUT CONFIRMED/A (Club confirms left ankle deltoid and anterior inferior tibiofibular ligament injuries sustained v Gamba 29 Nov; missed FC Tokyo squad 4 Dec; no return timetable; Kawasaki Frontale club announcement 5 Dec [Hub DSR-20261205-01] 2026-12-05), no usable alternate; ticked starter at 0% with no alternate, check
@@ -59,8 +59,8 @@ Built 2026-12-14 08:51 GMT. 214 availability rows. El Golazo in for 0/20 clubs.
 - RWB Akimoto Takahiro: DOUBT: DOUBT LIKELY/B (Absent v Verdy (29 Nov) after ACL Two; coach Kuroda attributed omissions of Nakamura and Akimoto to injury in general terms; no diagnosis or timetable; Nikkan Sports 29 Nov [Hub DSR-20261130-06] 2026-11-29)
 
 ### Yokohama F. Marinos (GW base)
-- LCB Fujii Shota: alternate Suwama Kosei removed: SUSPENDED LIKELY/A (Booked v Nagasaki 13 Dec; official log shows fourth separate J1 caution. Ban expected for R20 at Kobe 19 Dec. Formal list pending.; J.League player page 1631768 [Hub DSR-20261213-06] 2026-12-13)
-- RCB Inoue Taisei: alternate Suwama Kosei removed: SUSPENDED LIKELY/A (Booked v Nagasaki 13 Dec; official log shows fourth separate J1 caution. Ban expected for R20 at Kobe 19 Dec. Formal list pending.; J.League player page 1631768 [Hub DSR-20261213-06] 2026-12-13)
+- LCB Fujii Shota: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
+- RCB Inoue Taisei: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
 
 ### Mito (GW base)
 - No change
