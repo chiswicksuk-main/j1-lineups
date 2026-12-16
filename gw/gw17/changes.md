@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-16 08:51 GMT. 224 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-16 23:51 GMT. 228 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -39,7 +39,7 @@ Built 2026-12-16 08:51 GMT. 224 availability rows. El Golazo in for 0/20 clubs.
 - No change
 
 ### Kashima Antlers (GW base)
-- ST Suzuki Yuma: DOUBT: DOUBT CONFIRMED/A (Official R16 preview v Machida (16 Dec): hurt his leg and was substituted v Hiroshima (13 Dec), hospital tests on 14 Dec, condition a concern. No diagnosis, test result or ruling on 16 Dec match published.; J.League match 121601 preview [Hub LIVE-20261216-001] 2026-12-15)
+- ST Suzuki Yuma: DOUBT: DOUBT LIKELY/A (Not in Kashima's 20 for rearranged R16 v Machida (16 Dec) after 13 Dec leg injury and 14 Dec hospital tests. No diagnosis or test result published. R20 v Verdy (19 Dec) unresolved.; J.League match 121601 lineup [Hub LIVE-20261216-002] 2026-12-16)
 
 ### Kashiwa Reysol (GW base)
 - RAM Koizumi Yoshio: NEEDS PICK: Koizumi Yoshio SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (fourth J1 caution v Okayama 13 Dec). Covers rearranged R16 at Gamba 16 Dec only. Eligible again for R20 on 19 Dec, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-009] 2026-12-14), no usable alternate; ticked starter at 0% with no alternate, check
@@ -50,7 +50,7 @@ Built 2026-12-16 08:51 GMT. 224 availability rows. El Golazo in for 0/20 clubs.
 
 ### Vissel Kobe (GW base)
 - LCM Sasaki Daiju: DOUBT: DOUBT WATCH/A (Not in ACLE squad v Newcastle Jets (1 Dec), second straight omission; cause unconfirmed, no injury named; October meniscus records not reopened; R18 (6 Dec at Hiroshima) unresolved; J.League ACLE match 120101 lineup [Hub LIVE-20261201-006] 2026-12-01)
-- ST Osako Yuya: DOUBT: DOUBT UNKNOWN/A (Outside R19 matchday squad at Shimizu 12 Dec (not in XI or nine subs); cause unpublished. Follows 6 Dec concussion-protocol sub. Next J1 R20 v Yokohama FM 19 Dec.; J.League R19 match 121201 lineup [Hub LIVE-20261213-001] 2026-12-12)
+- ST Osako Yuya: DOUBT: DOUBT LIKELY/B (Trained separately at 16 Dec open session; participation in R20 v Yokohama FM (19 Dec) described as doubtful. Cause not stated. Follows omission from R19 squad on 12 Dec.; Sponichi Annex 16 Dec [Hub LIVE-20261217-002] 2026-12-16)
 
 ### Kyoto (GW base)
 - CB Suzuki Yoshinori: DOUBT: DOUBT LIKELY/B (Forced off at 22 min in R19 v JEF Chiba (13 Dec) after an accident, replaced by Ishida. No diagnosis or timetable. Next J1 R20 at Okayama 19 Dec.; Kyoto Shimbun 13 Dec; J.League R19 match 121303 lineup [Hub LIVE-20261214-005] 2026-12-13)
