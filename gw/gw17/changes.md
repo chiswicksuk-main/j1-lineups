@@ -23,7 +23,7 @@ Built 2026-12-19 08:51 GMT. 249 availability rows. El Golazo in for 0/20 clubs.
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 
 ### Cerezo Osaka (GW base)
-- Out: Nakamura Kosuke, Thiago Andrade. In: Sabbag Daccarett Pablo David, Abe Koto
+- Out: Thiago Andrade, Nakamura Kosuke. In: Abe Koto, Sabbag Daccarett Pablo David
 - GK Abe Koto: Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %
 - LM Sakata Reiya: DOUBT: DOUBT LIKELY/B (Replaced at 29 min at Chiba in R20 (19 Dec) after a blow to the lower back in a collision. No club diagnosis or timetable.; Sports Hochi and Football Zone 19 Dec [Hub DSR-20261219-15] 2026-12-19)
 - LCM Irvine Jackson: NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check
