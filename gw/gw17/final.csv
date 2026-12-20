@@ -9,13 +9,13 @@ Avispa Fukuoka,SdMQZTB5,LCM,htyTaRci,Miki Tomoya,90,,,,base,
 Avispa Fukuoka,SdMQZTB5,RCM,hpY3agH5,Maeda Kokoro,90,,,,base,"DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)"
 Avispa Fukuoka,SdMQZTB5,LAM,lKA8qbHS,Okuno Kohei,90,,,,base,
 Avispa Fukuoka,SdMQZTB5,RAM,WE71taps,Usui Shosei,90,,,,base,
-Avispa Fukuoka,SdMQZTB5,ST,xWA8OaC3,Morooka Shu,90,,,,base,
+Avispa Fukuoka,SdMQZTB5,ST,xWA8OaC3,Morooka Shu,0,,,,base,"NEEDS PICK: Morooka Shu SUSPENDED LIKELY/A (Fourth J1 caution (71 min) v Shimizu in R20 (19 Dec) per official record and Gekisaka count. Expected to miss R21 at Nagasaki (13 Feb 2027); formal notice pending.; J.League match record; Gekisaka 19 Dec [Hub DSR-20261219-17] 2026-12-19), no usable alternate; ticked starter at 0% with no alternate, check"
 Cerezo Osaka,rJJl6Vtt,GK,URF4WGKs,Abe Koto,?,,,,base,"Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %"
 Cerezo Osaka,rJJl6Vtt,LB,6NFqRQVg,Hernandez Javi,90,,,,base,
 Cerezo Osaka,rJJl6Vtt,LCB,8Ogy8KG1,Hatanaka Shinnosuke,90,,,,base,
 Cerezo Osaka,rJJl6Vtt,RCB,I9hJmtqd,Inoue Rikito,90,,,,base,
 Cerezo Osaka,rJJl6Vtt,RB,Ee6elGkD,Okuda Hayato,90,UL8ps7E2,Nakamura Takumi,,base,
-Cerezo Osaka,rJJl6Vtt,LM,0fHQnDlo,Sakata Reiya,90,0p3T6wOj,Fernandes Lucas,,base,DOUBT: DOUBT LIKELY/B (Replaced at 29 min at Chiba in R20 (19 Dec) after a blow to the lower back in a collision. No club diagnosis or timetable.; Sports Hochi and Football Zone 19 Dec [Hub DSR-20261219-15] 2026-12-19)
+Cerezo Osaka,rJJl6Vtt,LM,0fHQnDlo,Sakata Reiya,90,0p3T6wOj,Fernandes Lucas,,base,"DOUBT: DOUBT CONFIRMED/A (Club match review: hurt the top of his foot on landing at Chiba in R20 (19 Dec), off at 29 min. Earlier press report said lower back. No formal diagnosis or timetable.; Cerezo Osaka official news 20 Dec [Hub DSR-20261220-03] 2026-12-20)"
 Cerezo Osaka,rJJl6Vtt,LCM,SvwMecZH,Irvine Jackson,0,,,,base,"NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check"
 Cerezo Osaka,rJJl6Vtt,RCM,fVxtoo6b,Tanaka Shunta,90,,,,base,
 Cerezo Osaka,rJJl6Vtt,RM,jyU3B5mA,Yokoyama Yumeki,90,,,,base,
@@ -75,7 +75,7 @@ Kashima Antlers,4nNKlKo9,LCM,jqR08VnU,Matheus Bueno,90,,,,base,
 Kashima Antlers,4nNKlKo9,RCM,SQuTSYJ6,Misao Kento,90,,,,base,
 Kashima Antlers,4nNKlKo9,RM,jwWkkVGq,Matsumura Yuta,90,,,,base,
 Kashima Antlers,4nNKlKo9,SS,8bFqJwA4,Tokuda Homare,90,,,,base,
-Kashima Antlers,4nNKlKo9,ST,dSf1zcKS,Suzuki Yuma,90,,,,base,"DOUBT: DOUBT CONFIRMED/A (Outside Kashima's squad v Verdy in R20 (19 Dec), second omission in a row after 13 Dec injury exit. No diagnosis or return date.; J.League match 121901 lineup [Hub DSR-20261219-12] 2026-12-19)"
+Kashima Antlers,4nNKlKo9,ST,dSf1zcKS,Suzuki Yuma,0,,,,base,"NEEDS PICK: Suzuki Yuma OUT CONFIRMED/A (Club confirms left fifth metatarsal fracture sustained v Hiroshima (13 Dec). No recovery timetable published.; Kashima Antlers official news 20 Dec [Hub DSR-20261220-01] 2026-12-20), no usable alternate; ticked starter at 0% with no alternate, check"
 Kashiwa Reysol,hEbtKvnM,GK,08JXXFWr,Nagai Kengo,90,,,,base,
 Kashiwa Reysol,hEbtKvnM,LCB,GSJrgJyG,Sugioka Daiki,90,,,,base,
 Kashiwa Reysol,hEbtKvnM,CB,MwrXqvUh,Koga Taiyo,90,,,,base,
@@ -157,15 +157,15 @@ V-Varen Nagasaki,hl74HAcF,GK,SjRXLP3t,Goto Masaaki,90,,,,base,
 V-Varen Nagasaki,hl74HAcF,LCB,xdHE0Ub1,Ominami Takuma,90,,,,base,
 V-Varen Nagasaki,hl74HAcF,CB,Y3y21gqi,Doi Kanta,90,,,,base,
 V-Varen Nagasaki,hl74HAcF,RCB,n96QB1B0,Egawa Yusei,90,,,,base,
-V-Varen Nagasaki,hl74HAcF,LWB,SQuFbAWm,Yoneda Shunya,90,G8ciauwo,Iwasaki Yuto,,base,
+V-Varen Nagasaki,hl74HAcF,LWB,G8ciauwo,Iwasaki Yuto,?,,,,base,"Yoneda Shunya removed: SUSPENDED LIKELY/A (Booked at 47 min v Urawa in R20 (19 Dec); official history shows a fourth J1 caution. Expected one-match ban for R21 v Fukuoka (13 Feb 2027); formal notice pending.; J.League match 121906 live commentary [Hub DSR-20261220-04] 2026-12-19). Alternate promoted, set Start %"
 V-Varen Nagasaki,hl74HAcF,RWB,h0X32Mse,Onaga Hijiri,90,,,,base,
-V-Varen Nagasaki,hl74HAcF,LCM,UkZPfzff,Nabeshima Harumu,90,,,,base,
+V-Varen Nagasaki,hl74HAcF,LCM,UkZPfzff,Nabeshima Harumu,0,,,,base,"NEEDS PICK: Nabeshima Harumu SUSPENDED LIKELY/A (Booked at 14 min v Urawa in R20 (19 Dec); official history shows a fourth J1 caution. Expected one-match ban for R21 v Fukuoka (13 Feb 2027); formal notice pending.; J.League match 121906 live commentary [Hub DSR-20261220-05] 2026-12-19), no usable alternate; ticked starter at 0% with no alternate, check"
 V-Varen Nagasaki,hl74HAcF,RCM,fZS9KY5a,Yamaguchi Hotaru,90,,,,base,
 V-Varen Nagasaki,hl74HAcF,LAM,G8ciauwo,Iwasaki Yuto,90,OG4Fxxaa,Yasuda Kenshin,,base,
 V-Varen Nagasaki,hl74HAcF,RAM,QiA1xmop,Matheus Jesus,90,,,,base,
 V-Varen Nagasaki,hl74HAcF,ST,UZqISivt,Thiago,90,MwEOXKLO,Jonathan Junior,,base,
 Nagoya Grampus,6BeXoaup,GK,0fhdWFGG,Schmidt Daniel,90,,,,base,
-Nagoya Grampus,6BeXoaup,LCB,OfizaPZr,Sato Yota,90,,,,base,DOUBT: DOUBT LIKELY/B (Absent from Nagoya's 17 Dec open session after 13 Dec knee injury v Mito. No diagnosis or return date published. R20 (19 Dec) unclear.; Akasyachi Shimpo (Targma) public introduction 17 Dec [Hub DSR-20261217-02] 2026-12-17)
+Nagoya Grampus,6BeXoaup,LCB,OfizaPZr,Sato Yota,0,,,,base,"NEEDS PICK: Sato Yota OUT CONFIRMED/A (Club confirms right ACL rupture sustained v Mito (13 Dec), operated on the same day. No recovery timetable published.; Nagoya Grampus press release 20 Dec [Hub DSR-20261220-02] 2026-12-20), no usable alternate; ticked starter at 0% with no alternate, check"
 Nagoya Grampus,6BeXoaup,CB,GzIwlvOh,Fujii Haruya,0,,,,base,"NEEDS PICK: Fujii Haruya OUT CONFIRMED/A (Club confirms left medial malleolus stress fracture (CT and MRI) and surgery on 1 Dec; recovery timeframe not published; Nagoya Grampus press release 3 Dec [Hub DSR-20261204-01] 2026-12-03), no usable alternate; ticked starter at 0% with no alternate, check"
 Nagoya Grampus,6BeXoaup,RCB,EodlFepK,Hara Teruki,90,,,,base,
 Nagoya Grampus,6BeXoaup,LWB,Ee15y9WD,Izumi Ryuji,90,,,,base,DOUBT: DOUBT LIKELY/B (Refers to rehabilitation at 12 Dec session; full-team participation and return date unverified.; Akasyachi Shinpou (Targma) public intro 12 Dec [Hub DSR-20261212-11] 2026-12-12)
@@ -194,7 +194,7 @@ Shimizu S-Pulse,vPgupwAd,LWB,lG3wURuU,Sugai Hidehiro,90,ph1VM0Pc,Inoue Kenta,,ba
 Shimizu S-Pulse,vPgupwAd,RWB,IFLD5vh6,Fujii Tomoya,90,pbj3LB07,Capixaba,,base,
 Shimizu S-Pulse,vPgupwAd,LCM,E9Kqkmb9,Koizumi Kei,90,,,,base,
 Shimizu S-Pulse,vPgupwAd,RCM,WIUUxIZQ,Won Du-Jae,90,nV7Ds2BD,Shimamoto Yudai,,base,
-Shimizu S-Pulse,vPgupwAd,LAM,E1n4JRB3,Kitagawa Koya,90,rFH5vHWi,Germain Ryo,,base,
+Shimizu S-Pulse,vPgupwAd,LAM,E1n4JRB3,Kitagawa Koya,90,,,,base,alternate Germain Ryo removed: SUSPENDED LIKELY/A (Fourth J1 caution (65 min) v Fukuoka in R20 (19 Dec) per official record and Gekisaka count. Expected to miss R21 at Kashiwa (13 Feb 2027); formal notice pending.; J.League match record; Gekisaka 19 Dec [Hub DSR-20261219-16] 2026-12-19)
 Shimizu S-Pulse,vPgupwAd,RAM,ph1VM0Pc,Inoue Kenta,90,bPKJMAyC,Kozuka Kazuki,,base,
 Shimizu S-Pulse,vPgupwAd,ST,KG8pROGL,Oh Se-Hun,90,nNdRhuMn,Kinoshita Kosuke,,base,
 Urawa Reds,C8IHSxPk,GK,08SN98M6,Nishikawa Shusaku,90,,,,base,
