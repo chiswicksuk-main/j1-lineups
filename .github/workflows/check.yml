@@ -1,0 +1,22 @@
+name: rules
+# Separate from "build lineups", so a broken rule is reported without holding up the build.
+on:
+  push:
+    branches: [main]
+    paths: ["gw/**", "scripts/**"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  rules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/check_rules.py "$BASE"
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
