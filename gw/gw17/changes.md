@@ -29,7 +29,7 @@ Built 2026-12-21 08:51 GMT. 261 availability rows. El Golazo in for 0/20 clubs.
 - ST Morooka Shu: NEEDS PICK: Morooka Shu SUSPENDED CONFIRMED/A (J.League confirms one-match accumulation ban for the 19 Dec booking. Misses R21 at Nagasaki (13 Feb 2027); eligible again from R22 (20 Feb).; J.League news article 35661, 21 Dec [Hub DSR-20261221-02] 2026-12-21), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Cerezo Osaka (GW base)
-- Out: Nakamura Kosuke, Thiago Andrade. In: Sabbag Daccarett Pablo David, Abe Koto
+- Out: Nakamura Kosuke, Thiago Andrade. In: Abe Koto, Sabbag Daccarett Pablo David
 - GK Abe Koto: Nakamura Kosuke removed: OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after reported adductor discomfort. No diagnosis or return date.; J.League R19 match 121202 [Hub DSR-20261212-08] 2026-12-12). Alternate promoted, set Start %
 - LM Sakata Reiya: DOUBT: DOUBT CONFIRMED/A (Club match review: hurt the top of his foot on landing at Chiba in R20 (19 Dec), off at 29 min. Earlier press report said lower back. No formal diagnosis or timetable.; Cerezo Osaka official news 20 Dec [Hub DSR-20261220-03] 2026-12-20)
 - LCM Irvine Jackson: NEEDS PICK: Irvine Jackson OUT CONFIRMED/A (Absent from official R19 squad v Machida (12 Dec) after 11 Dec press injury report. Nature of injury and timeline unpublished.; J.League R19 match 121202 [Hub DSR-20261212-07] 2026-12-12), no usable alternate; ticked starter at 0% with no alternate, check
