@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-22 08:51 GMT. 266 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-22 23:52 GMT. 284 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -10,7 +10,6 @@ Built 2026-12-22 08:51 GMT. 266 availability rows. El Golazo in for 0/20 clubs.
 - Cerezo Osaka ST2: Sabbag Daccarett Pablo David promoted, set Start %
 - Kashima Antlers ST: NEEDS PICK, Suzuki Yuma OUT
 - Kashiwa Reysol RCM: NEEDS PICK, Nakagawa Nobuteru SUSPENDED
-- Kashiwa Reysol RAM: NEEDS PICK, Koizumi Yoshio SUSPENDED
 - Kawasaki Frontale RDM: NEEDS PICK, Yamamoto Yuki OUT
 - V-Varen Nagasaki LWB: Iwasaki Yuto promoted, set Start %
 - V-Varen Nagasaki LCM: NEEDS PICK, Nabeshima Harumu SUSPENDED
@@ -53,7 +52,6 @@ Built 2026-12-22 08:51 GMT. 266 availability rows. El Golazo in for 0/20 clubs.
 
 ### Kashiwa Reysol (GW base)
 - RCM Nakagawa Nobuteru: NEEDS PICK: Nakagawa Nobuteru SUSPENDED CONFIRMED/A (Official notice (17 Dec): one-match J1 accumulation ban after booking at Gamba in rearranged R16 (16 Dec). Out at Kawasaki in R20 (19 Dec). Eligible after the winter break, subject to selection.; J.League suspension notice 17 Dec [Hub DSR-20261217-01] 2026-12-17), no usable alternate; ticked starter at 0% with no alternate, check
-- RAM Koizumi Yoshio: NEEDS PICK: Koizumi Yoshio SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (fourth J1 caution v Okayama 13 Dec). Covers rearranged R16 at Gamba 16 Dec only. Eligible again for R20 on 19 Dec, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-009] 2026-12-14), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Kawasaki Frontale (GW base)
 - RDM Yamamoto Yuki: NEEDS PICK: Yamamoto Yuki OUT CONFIRMED/A (Club confirms left ankle deltoid and anterior inferior tibiofibular ligament injuries sustained v Gamba 29 Nov; missed FC Tokyo squad 4 Dec; no return timetable; Kawasaki Frontale club announcement 5 Dec [Hub DSR-20261205-01] 2026-12-05), no usable alternate; ticked starter at 0% with no alternate, check
