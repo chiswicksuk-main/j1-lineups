@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-22 23:52 GMT. 284 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-23 23:51 GMT. 290 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -42,7 +42,7 @@ Built 2026-12-22 23:52 GMT. 284 availability rows. El Golazo in for 0/20 clubs.
 
 ### Gamba Osaka (GW base)
 - LCB Sasaki Shogo: DOUBT: DOUBT LIKELY/B (R19 preview says he was injured v Yokohama FM on 6 Dec, replaced at 62 min; no diagnosis or recovery target; J.League R19 match 121203 preview [Hub DSR-20261211-05] 2026-12-11)
-- LDM Mito Rin: DOUBT: DOUBT LIKELY/B (Identified in Gamba's 21 Dec group-training photos; last played 9 Dec cup tie and missed later league squads, reason unpublished. Match readiness unverified.; Soccer Hihyo 22 Dec [Hub DSR-20261222-02] 2026-12-21)
+- LDM Mito Rin: DOUBT: DOUBT WATCH/A (Not in the XI or bench for the Emperor's Cup QF v Hiroshima (23 Dec) despite 21 Dec training sighting. Reason for omission not established; no new injury inferred.; JFA Emperor's Cup QF line-up 23 Dec [Hub CUP-20261223-06] 2026-12-23)
 
 ### Sanfrecce Hiroshima (GW base)
 - No change
@@ -69,6 +69,7 @@ Built 2026-12-22 23:52 GMT. 284 availability rows. El Golazo in for 0/20 clubs.
 ### Yokohama F. Marinos (GW base)
 - LCB Fujii Shota: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
 - RCB Inoue Taisei: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
+- ST Nitta Rio: DOUBT: DOUBT LIKELY/C (Started the Emperor's Cup QF v Yokohama FC (23 Dec) and was replaced after 21 min (official match data). Injury suggested only by fan reports; no diagnosis or return estimate.; J.League Emperor's Cup QF live data 23 Dec; fan board lead [Hub CUP-20261223-01] 2026-12-23)
 
 ### Mito (GW base)
 - No change
