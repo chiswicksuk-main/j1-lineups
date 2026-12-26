@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-24 08:51 GMT. 298 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-26 08:52 GMT. 300 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -69,7 +69,7 @@ Built 2026-12-24 08:51 GMT. 298 availability rows. El Golazo in for 0/20 clubs.
 ### Yokohama F. Marinos (GW base)
 - LCB Fujii Shota: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
 - RCB Inoue Taisei: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
-- ST Nitta Rio: DOUBT: DOUBT CONFIRMED/B (Stretchered off after 21 min of the Emperor's Cup QF at Yokohama FC (23 Dec) after a blow to the left knee. No club diagnosis or return estimate.; Sports Hochi 23 Dec; J.League Emperor's Cup QF live data [Hub LIVE-20261224-001] 2026-12-23)
+- ST Nitta Rio: DOUBT: DOUBT CONFIRMED/A (JFA Emperor's Cup QF review (24 Dec) confirms he hurt the left knee area and could not continue on 23 Dec, replaced at 21 min. No club diagnosis or return timetable. No February readiness inferred.; JFA news 00037206, 24 Dec [Hub LIVE-20261226-DOT01] 2026-12-24)
 
 ### Mito (GW base)
 - No change
