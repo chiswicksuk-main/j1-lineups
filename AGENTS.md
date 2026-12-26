@@ -42,3 +42,9 @@ overrides > El Golazo > base adjusted by A/B availability news. C/D news is only
 
 Small commits, one source per commit, message like `avail: Hiroshima Kim Ju-sung DOUBT A (J.League R14)`.
 Before committing, run `python scripts/build.py` and commit the regenerated `final.csv` and `changes.md` with your change (standard library only, nothing to install). The GitHub Action also rebuilds on push, but do not rely on it alone. Then read `gw/gwNN/changes.md` for anything flagged.
+
+## Checks
+
+Run `bash scripts/check.sh` before you push. It fails if an old availability row was edited or removed, or if `final.csv` is out of date. GitHub checks the append-only rule on every push as well.
+
+Claude sessions opened on this repo are also blocked from editing `overrides.csv` and the script-owned files (`.claude/settings.json`). Other AIs have no such block, so the table above still applies to them. If one of those files looks wrong, tell Matsu.
