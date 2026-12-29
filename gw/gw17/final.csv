@@ -1,7 +1,7 @@
 club,club_id,slot,player_id,player,start_pct,alt_id,alt,alt_pct,layer,flags
 Avispa Fukuoka,SdMQZTB5,GK,MR1NsPbH,Nagaishi Takumi,90,,,,base,
 Avispa Fukuoka,SdMQZTB5,LCB,ADoSopEl,Kamijima Takumi,90,,,,base,
-Avispa Fukuoka,SdMQZTB5,CB,EsVbuR9o,Fukazawa Daiki,90,,,,base,
+Avispa Fukuoka,SdMQZTB5,CB,EsVbuR9o,Fukazawa Daiki,90,,,,base,"DOUBT: DOUBT WATCH/A (Started at Nagoya 29 Nov, replaced 65 min; absent from XI and bench 6, 13 and 19 Dec. Three straight J1 omissions; no confirmed cause or injury.; J.League match 121905 lineup, 19 Dec [Hub DOT-20261229-INJ01] 2026-12-19)"
 Avispa Fukuoka,SdMQZTB5,RCB,YsZ3MgWT,Miya Daiki,90,,,,base,
 Avispa Fukuoka,SdMQZTB5,LWB,UiYBwUra,Hashimoto Yu,90,,,,base,
 Avispa Fukuoka,SdMQZTB5,RWB,dYW1bzfr,Shigemi Masato,90,YHHDVLln,Maejima Yota,,base,
@@ -144,7 +144,7 @@ Yokohama F. Marinos,4h6TMt23,RAM,jmRO1dmQ,Tono Daiya,90,,,,base,
 Yokohama F. Marinos,4h6TMt23,ST,pGzXTrhh,Nitta Rio,90,nojtqShj,Tanimura Kaina,,base,"DOUBT: DOUBT CONFIRMED/A (JFA Emperor's Cup QF review (24 Dec) confirms he hurt the left knee area and could not continue on 23 Dec, replaced at 21 min. No club diagnosis or return timetable. No February readiness inferred.; JFA news 00037206, 24 Dec [Hub LIVE-20261226-DOT01] 2026-12-24)"
 Mito,GliRsh4P,GK,dInRxWRL,Slowik Jakub,90,,,,base,
 Mito,GliRsh4P,LB,IRqD6bib,Osaki Koshi,90,,,,base,
-Mito,GliRsh4P,LCB,IeqGfDmp,Itakura Kenta,90,,,,base,
+Mito,GliRsh4P,LCB,IeqGfDmp,Itakura Kenta,90,,,,base,"DOUBT: DOUBT WATCH/A (Started at Cerezo 5 Dec, replaced 45+2 min; absent from XI and bench 13 and 19 Dec. No confirmed injury or reason.; J.League match 121903 lineup, 19 Dec [Hub DOT-20261229-INJ03] 2026-12-19)"
 Mito,GliRsh4P,RCB,4b1VwlEE,Kimoto Yasuki,90,,,,base,
 Mito,GliRsh4P,RB,GtrS0era,Mase Takumi,90,,,,base,
 Mito,GliRsh4P,LM,t0RDaqJt,Nishihara Motoki,90,,,,base,

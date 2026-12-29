@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-29 08:51 GMT. 309 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-29 23:52 GMT. 320 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -24,6 +24,7 @@ Built 2026-12-29 08:51 GMT. 309 availability rows. El Golazo in for 0/20 clubs.
 ## By club
 
 ### Avispa Fukuoka (GW base)
+- CB Fukazawa Daiki: DOUBT: DOUBT WATCH/A (Started at Nagoya 29 Nov, replaced 65 min; absent from XI and bench 6, 13 and 19 Dec. Three straight J1 omissions; no confirmed cause or injury.; J.League match 121905 lineup, 19 Dec [Hub DOT-20261229-INJ01] 2026-12-19)
 - RCM Maeda Kokoro: DOUBT: DOUBT WATCH/B (Started R17 at Nagoya (29 Nov), replaced at 19 minutes after apparently catching his foot in the turf and favouring his leg (reporter observation); no diagnosis or timetable; R18 in doubt; J.League match 112904 live commentary; Nishi Nippon Sports [Hub LIVE-20261129-003] 2026-11-29)
 - ST Morooka Shu: NEEDS PICK: Morooka Shu SUSPENDED CONFIRMED/A (J.League confirms one-match accumulation ban for the 19 Dec booking. Misses R21 at Nagasaki (13 Feb 2027); eligible again from R22 (20 Feb).; J.League news article 35661, 21 Dec [Hub DSR-20261221-02] 2026-12-21), no usable alternate; ticked starter at 0% with no alternate, check
 
@@ -71,7 +72,7 @@ Built 2026-12-29 08:51 GMT. 309 availability rows. El Golazo in for 0/20 clubs.
 - ST Nitta Rio: DOUBT: DOUBT CONFIRMED/A (JFA Emperor's Cup QF review (24 Dec) confirms he hurt the left knee area and could not continue on 23 Dec, replaced at 21 min. No club diagnosis or return timetable. No February readiness inferred.; JFA news 00037206, 24 Dec [Hub LIVE-20261226-DOT01] 2026-12-24)
 
 ### Mito (GW base)
-- No change
+- LCB Itakura Kenta: DOUBT: DOUBT WATCH/A (Started at Cerezo 5 Dec, replaced 45+2 min; absent from XI and bench 13 and 19 Dec. No confirmed injury or reason.; J.League match 121903 lineup, 19 Dec [Hub DOT-20261229-INJ03] 2026-12-19)
 
 ### V-Varen Nagasaki (GW base)
 - Out: Yoneda Shunya. In: none
