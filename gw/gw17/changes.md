@@ -1,6 +1,6 @@
 # GW17 lineups
 
-Built 2026-12-30 08:51 GMT. 321 availability rows. El Golazo in for 0/20 clubs.
+Built 2026-12-31 23:51 GMT. 326 availability rows. El Golazo in for 0/20 clubs.
 
 ## Needs you
 
@@ -11,6 +11,7 @@ Built 2026-12-30 08:51 GMT. 321 availability rows. El Golazo in for 0/20 clubs.
 - Kashima Antlers ST: NEEDS PICK, Suzuki Yuma OUT
 - Kashiwa Reysol RCM: NEEDS PICK, Nakagawa Nobuteru SUSPENDED
 - Kawasaki Frontale RDM: NEEDS PICK, Yamamoto Yuki OUT
+- Machida RWB: NEEDS PICK, Akimoto Takahiro OUT
 - V-Varen Nagasaki LWB: Iwasaki Yuto promoted, set Start %
 - V-Varen Nagasaki LCM: NEEDS PICK, Nabeshima Harumu SUSPENDED
 - Nagoya Grampus LCB: NEEDS PICK, Sato Yota OUT
@@ -64,7 +65,7 @@ Built 2026-12-30 08:51 GMT. 321 availability rows. El Golazo in for 0/20 clubs.
 - CB Suzuki Yoshinori: DOUBT: DOUBT LIKELY/B (Forced off at 22 min in R19 v JEF Chiba (13 Dec) after an accident, replaced by Ishida. No diagnosis or timetable. Next J1 R20 at Okayama 19 Dec.; Kyoto Shimbun 13 Dec; J.League R19 match 121303 lineup [Hub LIVE-20261214-005] 2026-12-13)
 
 ### Machida (GW base)
-- RWB Akimoto Takahiro: DOUBT: DOUBT LIKELY/B (Absent v Verdy (29 Nov) after ACL Two; coach Kuroda attributed omissions of Nakamura and Akimoto to injury in general terms; no diagnosis or timetable; Nikkan Sports 29 Nov [Hub DSR-20261130-06] 2026-11-29)
+- RWB Akimoto Takahiro: NEEDS PICK: Akimoto Takahiro OUT LIKELY/B (Still listed among Machida's injured on 24 Dec; outside all five squads 6 to 23 Dec. No diagnosis or return date.; Tokyo Sports, 24 Dec [Hub LIVE-20261231-007] 2026-12-24), no usable alternate; ticked starter at 0% with no alternate, check
 
 ### Yokohama F. Marinos (GW base)
 - LCB Fujii Shota: alternate Suwama Kosei removed: SUSPENDED CONFIRMED/A (Official notice: one-match accumulation ban (booked v Nagasaki 13 Dec). Covers R20 at Kobe 19 Dec. Eligible again after the winter break, subject to selection.; J.League suspension notice 35607 [Hub LIVE-20261214-010] 2026-12-14)
